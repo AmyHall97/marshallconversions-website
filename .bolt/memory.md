@@ -13,7 +13,8 @@
 
 ## Visual design & UX direction
 
-- Price cards: each has an image, "X% of our customers choose this" line, "Most popular" tag on one card, and a `.price-card__price` block with small uppercase label + price rendered inline on one line (label styled to flow with price to fit narrow screens).
+- Price cards: each has an image, description, "Most popular" tag on one card, and a `.price-card__price` block with small uppercase label + price rendered inline on one line (label styled to flow with price to fit narrow screens).
+- The "X% of our customers choose this" lines were removed from all four cards (user request); cards now contain image, description, tag, price, and button only.
 - Page structure: top dark hero section with an offer-pill span, sectioned body, `.price-note` under the cards, bottom CTA block ("Your Quote Is One Quick Call Away").
 - Responsive check target: 375px mobile; price label + price must fit one line.
 
@@ -32,3 +33,4 @@
 - Assumed CTA section targets phone contact rather than a form; not yet confirmed.
 - Industry inferred as conservatory/roof installations from card names and roof-upgrade offer; brand colors/typography not yet observed.
 - Single £1,995 price applied uniformly per user request; per-conservatory-type price differentiation may return later (source: client quote-options page, subject to survey).
+- Reason for removing the customer-choice percentage lines unknown; may be re-added in another form.
