@@ -195,3 +195,15 @@ strong { font-weight: 800; }
 
 @media (max-width: 699px) { .hero__ticks { display: none; } .hero__lead { margin-bottom: 0; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+
+/* Mobile only: headline → form → sub-heading → badges */
+@media (max-width: 767px) {
+  .hero__inner { display: flex; flex-direction: column; gap: 1.25rem; }
+  .hero__copy { display: contents; }
+  .hero .eyebrow { order: 1; align-self: flex-start; margin-bottom: -0.75rem; }
+  .hero h1 { order: 2; margin-bottom: 0; }
+  #form { order: 3; width: 100%; box-sizing: border-box; background: #fff; }
+  .hero__lead { order: 4; margin-bottom: 0; }
+  .hero__ticks { order: 5; }
+  .hero .badges { order: 6; margin-top: 0; }
+}
