@@ -1,0 +1,12 @@
+{
+  // Cloudflare Worker (static assets) for the Marshall price-guide funnel.
+  // Custom domain is added in the dashboard: price-guide.<domain>
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "marshall-conversions-website",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
