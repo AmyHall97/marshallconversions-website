@@ -169,7 +169,7 @@ strong { font-weight: 800; }
 .price-card__body h3 { margin: 0; }
 .price-card__desc { color: var(--muted); font-size: .95rem; margin: 0; }
 .price-card__price { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: .8rem 0; }
-.price-card__price small { display: block; color: var(--muted); font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; font-weight: 800; }
+.price-card__price small { color: var(--muted); font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; font-weight: 800; margin-right: .5rem; }
 .price-card__price strong { font-size: 1.4rem; white-space: nowrap; }
 .price-card__stat { font-size: .9rem; font-weight: 800; margin: 0; }
 .price-card__list { list-style: none; padding: 0; margin: 0; display: grid; gap: .35rem; font-size: .92rem; }

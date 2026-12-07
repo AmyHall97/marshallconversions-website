@@ -28,10 +28,8 @@ Build command: `npm run build` · Deploy command: `npx wrangler deploy` · Custo
 
 ## Placeholders to replace (search the code for these)
 
-- `GUIDE PRICE PLACEHOLDER`: four `£X,XXX – £X,XXX` guide prices on Page 2
 - `SALES DATA PLACEHOLDER`: four "X% of our customers choose this" lines on Page 2
 - `VERIFY which tier is most popular`: the "Most popular" tag (currently on Victorian)
-- `OFFER`: "Solid roof upgrades from just £1,495", taken from the client's current ad. Verify it before launch.
 - `TODO (GHL)`: set the survey redirect to `https://price-guide.<domain>/price-guide`
 - `TODO: pass selected tier`: in `price-guide.js`
 
